@@ -127,7 +127,7 @@ td.num, th.num { text-align: right; }
 /* Detail dialog */
 dialog.detail { background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 14px; max-width: 680px; width: calc(100% - 40px); padding: 0; max-height: calc(100vh - 16px); overflow-y: auto; }
 dialog.detail::backdrop { background: rgba(28, 26, 22, 0.55); }
-.detail-head { display: flex; justify-content: space-between; gap: 16px; padding: 4px 22px 0; }
+.detail-head { display: flex; justify-content: space-between; gap: 16px; padding: 8px 22px; position: sticky; top: 0; background: var(--panel); z-index: 1; }
 .detail-head h2 { margin: 4px 0 2px; font-size: 22px; letter-spacing: -0.02em; }
 .detail-section { padding: 2px 22px 6px; }
 .detail-section h3 { margin: 5px 0 3px; font-size: 14px; }

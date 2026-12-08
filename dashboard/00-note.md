@@ -2,9 +2,7 @@
 
 This dashboard ranks 198 pre-token protocols by an implied value, and tells
 you how to farm each one. Read the validation first: it is the whole point.
-The strip at the top of the page carries the same numbers, so the first
-screenshot shows the proof, not just the board. The headline number is the
-blind test: a listed-date split, not leave-one-out — **x2.78**. And the census
+The headline number is the blind test: a listed-date split, not leave-one-out — **x2.78**. And the census
 below accounts for all 758 protocols in the snapshot, not just the 198 on the
 board. Every implied value also carries a 90% bootstrap band — the bands
 are wide, and they are shown, not hidden.
@@ -35,9 +33,7 @@ Lending x5.83, CEX x7.76, Canonical Bridge x7.77.
 A second blind test, in a different dimension: a size split trains on the
 64 largest-TVL comps and tests on the 64 smallest, median error **x3.45**.
 The board ranks mostly smaller protocols, so this probes whether the curve
-still prices the small ones it is actually used for. It is worse than the
-listed-date split's x2.78 and is shown as the second number, not the
-headline. It is a size split, not a walk-forward.
+still prices the small ones it is actually used for. It is a size split, not a walk-forward.
 
 ## How this entry meets the judge's five criteria, in order
 
@@ -140,7 +136,7 @@ The multipliers are the inputs the bounty names — TVL, seven-day
 growth, age — so they stay, and the grid search above is how their
 weights were set. The honest reading: the data is noisy (market cap
 over TVL runs from 0.00025x to 400x across the comps), and no
-regression fixes that. What follows is what the model does about it.
+regression fixes that.
 
 ## Uncertainty bands — bootstrap
 
